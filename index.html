@@ -262,7 +262,7 @@ document.getElementById('ylist').innerHTML=Y.map(y=>`<section><h3>${y}</h3><div 
 const els=[...document.querySelectorAll('section.band > .wrap')];
 els.forEach(el=>el.classList.add('rv'));
 if('IntersectionObserver' in window){
-const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -12% 0px'});
+const io=new IntersectionObserver(es=>{es.forEach(e=>{e.target.classList.toggle('in',e.isIntersecting)})},{threshold:0,rootMargin:'0px 0px -12% 0px'});
 els.forEach(el=>io.observe(el));
 }else{els.forEach(el=>el.classList.add('in'))}
 document.getElementById('yr').textContent=new Date().getFullYear();
