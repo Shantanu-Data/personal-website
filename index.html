@@ -232,15 +232,17 @@ footer{background:#14181a;color:#a9b2ad;font-size:14px;padding:18px max(5vw,16px
 
 <script>
 {
-const Y=[2020,2022,2023,2025,2026];
+const Y=[2020,2022,2023,2024,2025,2026];
 const L=['Education','Experience'];
 const M=[
- [2020,0,'Class X, St. Edmund’s School'],
- [2022,0,'Class XII, DPS Vasant Kunj'],
- [2023,0,'Began B.Tech at NSUT'],
- [2023,0,'Began B.S. at IIT Madras'],
+ [2020,0,'Scored 95.8% in Class X Board Exams (St. Edmund’s School, Shillong)'],
+ [2022,0,'Scored 96.8% in Class XII Board Exams (DPS, Vasant Kunj)'],
+ [2023,0,'Began B.Tech (in IT) at NSUT'],
+ [2023,0,'Began B.S. (Data Science) at IIT Madras'],
+ [2024,0,'Awarded Scholarship in NSUT for securing Rank 2 in a class of 72 students'],
  [2025,1,'Summer Internship, EY'],
- [2026,1,'Internship, Axis Bank']
+ [2026,1,'Internship, Axis Bank'],
+ [2026,0,'Received Diploma in Data Science from IIT Madras']
 ];
 document.getElementById('ylist').innerHTML=Y.map(y=>`<section><h3>${y}</h3><div class="items">${M.filter(m=>m[0]===y).map(m=>`<div class="chip">${m[2]}</div>`).join('')}</div></section>`).join('');
 const els=[...document.querySelectorAll('section.band > .wrap')];
