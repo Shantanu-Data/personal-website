@@ -183,8 +183,11 @@ nav a.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .job p{font-size:16px}
 .edu{margin-top:44px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .ed{background:var(--card);border-radius:14px;padding:20px 22px}
-.ed h3{font-size:19px;margin-bottom:6px}
+.ed h3{font-size:19px;margin-bottom:8px}
+.ed h3 .nm{white-space:nowrap}
 .ed p{margin:0;color:var(--soft);font-size:15.5px}
+.ed p+p{margin-top:4px}
+@media(max-width:600px){.ed h3 .nm{white-space:normal}}
 @media(max-width:700px){.jobs,.edu{grid-template-columns:1fr}}
 </style>
 <section class="band" id="work"><div class="wrap">
@@ -204,8 +207,8 @@ nav a.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
     </article>
   </div>
   <div class="edu">
-    <div class="ed"><h3>Netaji Subhas University of Technology (NSUT), New Delhi</h3><p>B.Tech, Information Technology with Network and Information Security · Since 2023 · CGPA 8.71</p></div>
-    <div class="ed"><h3>Indian Institute of Technology (IIT), Madras</h3><p>B.S., Data Science and Programming · Since 2023 · CGPA 7.99</p></div>
+    <div class="ed"><h3><span class="nm">Netaji Subhas University of Technology</span> (NSUT), New Delhi</h3><p>B.Tech, Information Technology with Network and Information Security</p><p>Batch: 2027 · CGPA: 8.71</p></div>
+    <div class="ed"><h3><span class="nm">Indian Institute of Technology</span> (IIT), Madras</h3><p>B.S., Data Science and Programming</p><p>Since 2023 · CGPA: 7.99</p></div>
   </div>
 </div></section>
 
@@ -218,6 +221,8 @@ nav a.cta:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 .cl a:hover{background:#ffdb66;transform:translateY(-1px)}
 .cl a:focus-visible{outline:3px solid #fff;outline-offset:3px}
 footer{background:#14181a;color:#a9b2ad;font-size:14px;padding:18px max(5vw,16px);border-top:1px solid #2a3130}
+footer .wrap{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px}
+footer .mono{color:#fff;margin:0;font-size:18px}
 </style>
 <section class="band contact" id="contact"><div class="wrap">
   <h2><b>L</b>et's <b>C</b>onnect</h2>
@@ -228,7 +233,7 @@ footer{background:#14181a;color:#a9b2ad;font-size:14px;padding:18px max(5vw,16px
     <a href="https://www.instagram.com/shantanu_agarwal_12/">Instagram</a>
   </div>
 </div></section>
-<footer><div class="wrap">Shantanu Agarwal · New Delhi</div></footer>
+<footer><div class="wrap"><a class="mono" href="#top" aria-label="Shantanu Agarwal, back to top">SA<span>.</span></a><span>New Delhi</span><span>© <span id="yr">2026</span></span></div></footer>
 
 <script>
 {
@@ -251,6 +256,7 @@ if('IntersectionObserver' in window){
 const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:0,rootMargin:'0px 0px -12% 0px'});
 els.forEach(el=>io.observe(el));
 }else{els.forEach(el=>el.classList.add('in'))}
+document.getElementById('yr').textContent=new Date().getFullYear();
 }
 </script>
 <!-- Cloudflare Web Analytics --><script type='module' src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "318259f5efcf415b9c785220f2bbc175"}'></script><!-- End Cloudflare Web Analytics -->
