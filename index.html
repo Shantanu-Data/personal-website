@@ -188,12 +188,16 @@ nav a.lor:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 <style>
 .jobs,.edu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
 .jobs{margin-top:30px}
-.edu{margin-top:18px}
-.job,.ed{background:var(--card);border-radius:14px;padding:22px 24px}
-.job .when{display:block;font-size:14.5px;color:var(--soft);white-space:nowrap;margin-bottom:6px}
-.job h3,.ed h3{font-size:19px;margin-bottom:8px}
-.job .org{font-weight:700;font-size:15.5px;margin:0 0 8px}
-.job p,.ed p{margin:0;color:var(--soft);font-size:15.5px;line-height:1.55}
+.edu{margin-top:36px}
+.job{position:relative;padding:22px 24px 0}
+.job::before{content:"";position:absolute;left:0;right:0;top:0;height:4px;border-radius:4px;background:var(--red)}
+.job .when{display:block;font-size:15px;color:var(--soft);white-space:nowrap}
+.job h3{font-size:21px}
+.job .org{font-weight:700;margin:6px 0 10px}
+.job p{font-size:16px;margin:0}
+.ed{background:var(--card);border-radius:14px;padding:22px 24px}
+.ed h3{font-size:19px;margin-bottom:8px}
+.ed p{margin:0;color:var(--soft);font-size:15.5px}
 .ed p+p{margin-top:4px}
 @media(min-width:1180px){.ed h3 .nm{white-space:nowrap}}
 @media(max-width:700px){.jobs,.edu{grid-template-columns:1fr}}
